@@ -94,3 +94,8 @@ pessimistic versus the sealed unique-solution tests (whose cap is 1.3 s
 per file). A pathological stress outside the hidden spec (64 x 8x8, all
 5-cell `+` cages, no givens, non-unique) can still explode in search; the
 hidden f05 is `+` cages of 2-4 cells with unique solutions.
+
+
+[![make.fun · u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530](https://make.fun/badge/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530.svg)](https://make.fun/bounty/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530)
+[![rank](https://make.fun/badge/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530/Reignsza/kenken-cage-blitz/rank.svg)](https://make.fun/bounty/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530)
+[![reward](https://make.fun/badge/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530/Reignsza/kenken-cage-blitz/reward.svg)](https://make.fun/bounty/u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-kenken-cage-blitz-fastest-arithmetic-grid-b0c50530)
